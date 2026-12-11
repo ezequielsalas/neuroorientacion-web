@@ -19,7 +19,8 @@ window.NEURO_CONFIG = {
   phoneDisplay: "849-206-0193",
   whatsappDefaultMessage: "Hola Neuro Orientación, me gustaría solicitar información sobre sus servicios.",
   email: "",
-  address: "República Dominicana · Consultar ubicación al agendar",
+  address: "Av. Lope de Vega, Plaza Progreso, Cuarto Nivel, Suite 410, Santo Domingo, República Dominicana",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Av.+Lope+de+Vega,+Plaza+Progreso,+Santo+Domingo,+Republica+Dominicana",
   schedule: "Lunes a sábado · Atención con cita previa",
 
   // Dominio del sitio (actualizar al publicar para SEO / enlaces compartidos)

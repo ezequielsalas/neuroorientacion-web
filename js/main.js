@@ -32,6 +32,18 @@
       el.textContent = config.phoneDisplay || "849-206-0193";
     });
 
+    if (config.mapsUrl) {
+      document.querySelectorAll("[data-maps-link]").forEach((el) => {
+        el.setAttribute("href", config.mapsUrl);
+      });
+    }
+
+    if (config.address) {
+      document.querySelectorAll("[data-address-text]").forEach((el) => {
+        el.textContent = config.address;
+      });
+    }
+
     const addressEl = document.getElementById("contact-address");
     if (addressEl && config.address) addressEl.textContent = config.address;
 
