@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustración serena de clases de masaje infantil, calma sensorial y contacto nutritivo">
+  <defs>
+    <linearGradient id="bgMas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF2FA"/>
+      <stop offset="55%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EAF7FF"/>
+    </linearGradient>
+    <linearGradient id="mPink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF6BC8"/>
+      <stop offset="100%" stop-color="#EB149E"/>
+    </linearGradient>
+    <linearGradient id="mSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58C6F8"/>
+      <stop offset="100%" stop-color="#00A9DC"/>
+    </linearGradient>
+    <linearGradient id="mSun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE084"/>
+      <stop offset="100%" stop-color="#FFB933"/>
+    </linearGradient>
+    <filter id="sh4" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0F1E4D" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgMas)"/>
+
+  <!-- Ondas de calma y serenidad -->
+  <circle cx="400" cy="300" r="245" fill="#EB149E" opacity="0.05"/>
+  <circle cx="400" cy="300" r="190" fill="#00BCE8" opacity="0.07"/>
+  <circle cx="400" cy="300" r="135" fill="#FFB72B" opacity="0.09"/>
+
+  <!-- Nube mullida suave central -->
+  <g filter="url(#sh4)">
+    <path d="M 225 410 H 575 A 68 68 0 0 0 588 276 A 92 92 0 0 0 416 232 A 84 84 0 0 0 264 268 A 72 72 0 0 0 225 410 Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Luna dulce y estrellas (ambiente relajante) -->
+  <g filter="url(#sh4)">
+    <path d="M 185 110 A 56 56 0 1 0 245 190 A 44 44 0 1 1 185 110 Z" fill="url(#mSun)"/>
+  </g>
+
+  <!-- Símbolo cálido de cuidado: dos arcos protectores abrazando un corazón suave -->
+  <g filter="url(#sh4)">
+    <!-- Arcos de manos / abrigo -->
+    <path d="M 285 335 C 290 382 340 404 400 404 C 460 404 510 382 515 335" fill="none" stroke="url(#mSky)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M 320 355 C 335 380 366 390 400 390 C 434 390 465 380 480 355" fill="none" stroke="#0FC29B" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- Corazón sereno central -->
+    <path d="M 400 350 C 400 350 338 308 338 268 C 338 247 354 233 374 233 C 387 233 396 240 400 249 C 404 240 413 233 426 233 C 446 233 462 247 462 268 C 462 308 400 350 400 350 Z" fill="url(#mPink)"/>
+    <circle cx="384" cy="272" r="9" fill="#FFFFFF" opacity="0.4"/>
+  </g>
+
+  <!-- Estrellitas y gotitas sensoriales -->
+  <path d="M 600 135 L 609 154 L 630 156 L 614 170 L 618 190 L 600 180 L 582 190 L 586 170 L 570 156 L 591 154 Z" fill="#FFB72B"/>
+  <path d="M 652 212 L 657 223 L 669 224 L 660 232 L 662 244 L 652 238 L 642 244 L 644 232 L 635 224 L 647 223 Z" fill="#00BCE8"/>
+  <circle cx="176" cy="458" r="14" fill="#EB149E" opacity="0.5"/>
+  <circle cx="628" cy="452" r="18" fill="#0FC29B" opacity="0.55"/>
+  <circle cx="290" cy="140" r="10" fill="#50B2EC" opacity="0.65"/>
+</svg>

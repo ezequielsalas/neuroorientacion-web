@@ -1,0 +1,17 @@
+{
+  "name": "Neuro Orientación — Centro Terapéutico y Psicológico",
+  "short_name": "Neuro Orientación",
+  "description": "Centro terapéutico y psicológico especializado en neurodesarrollo infantil, evaluaciones neuropsicológicas, terapias, estimulación temprana y masaje infantil.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFDF9",
+  "theme_color": "#0D35E0",
+  "lang": "es-DO",
+  "icons": [
+    {
+      "src": "assets/images/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

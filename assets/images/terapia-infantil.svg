@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ilustración de terapias infantiles, lenguaje, lectoescritura y apoyo escolar">
+  <defs>
+    <linearGradient id="bgTer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF7FF"/>
+      <stop offset="100%" stop-color="#FFF2FA"/>
+    </linearGradient>
+    <linearGradient id="cardBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3561FF"/>
+      <stop offset="100%" stop-color="#0D35E0"/>
+    </linearGradient>
+    <linearGradient id="cardCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3F8"/>
+      <stop offset="100%" stop-color="#00A6D6"/>
+    </linearGradient>
+    <linearGradient id="cardMag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF5BBD"/>
+      <stop offset="100%" stop-color="#EB149E"/>
+    </linearGradient>
+    <linearGradient id="cardSun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD464"/>
+      <stop offset="100%" stop-color="#FFB124"/>
+    </linearGradient>
+    <linearGradient id="cardMint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3BE0BA"/>
+      <stop offset="100%" stop-color="#0FC29B"/>
+    </linearGradient>
+    <filter id="sh2" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0F1E4D" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgTer)"/>
+  <circle cx="120" cy="110" r="90" fill="#00BCE8" opacity="0.12"/>
+  <circle cx="690" cy="390" r="110" fill="#FFB72B" opacity="0.15"/>
+
+  <!-- Libro abierto central (Súper Maestra & Lectoescritura) -->
+  <g filter="url(#sh2)">
+    <path d="M 180 355 Q 290 320 400 355 L 400 175 Q 290 140 180 175 Z" fill="#FFFFFF"/>
+    <path d="M 620 355 Q 510 320 400 355 L 400 175 Q 510 140 620 175 Z" fill="#F9FCFF"/>
+    <line x1="400" y1="175" x2="400" y2="355" stroke="#D8E6FB" stroke-width="4"/>
+
+    <!-- Letras coloridas en página izquierda -->
+    <rect x="215" y="198" width="54" height="54" rx="14" fill="url(#cardCyan)"/>
+    <text x="242" y="236" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="30" fill="#FFFFFF">A</text>
+    <rect x="282" y="198" width="54" height="54" rx="14" fill="url(#cardMag)"/>
+    <text x="309" y="236" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="30" fill="#FFFFFF">B</text>
+    <rect x="215" y="268" width="142" height="12" rx="6" fill="#DCEBFF"/>
+    <rect x="215" y="292" width="112" height="12" rx="6" fill="#E8F1FF"/>
+
+    <!-- Gráfico de estrellas y progreso en página derecha -->
+    <rect x="442" y="200" width="136" height="54" rx="16" fill="#FFF7E2"/>
+    <circle cx="475" cy="227" r="14" fill="url(#cardSun)"/>
+    <circle cx="510" cy="227" r="14" fill="url(#cardMint)"/>
+    <circle cx="545" cy="227" r="14" fill="url(#cardBlue)"/>
+    <rect x="442" y="272" width="136" height="12" rx="6" fill="#DCEBFF"/>
+    <rect x="442" y="296" width="96" height="12" rx="6" fill="#E8F1FF"/>
+  </g>
+
+  <!-- Burbujas de habla y lenguaje flotantes -->
+  <g filter="url(#sh2)">
+    <rect x="92" y="88" width="150" height="72" rx="26" fill="url(#cardBlue)"/>
+    <circle cx="138" cy="124" r="7" fill="#FFFFFF"/>
+    <circle cx="167" cy="124" r="7" fill="#FFFFFF"/>
+    <circle cx="196" cy="124" r="7" fill="#FFFFFF"/>
+  </g>
+
+  <g filter="url(#sh2)">
+    <rect x="556" y="76" width="154" height="76" rx="26" fill="url(#cardMint)"/>
+    <path d="M 606 116 L 624 132 L 660 98" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Piezas de rompecabezas / lápiz abajo -->
+  <g filter="url(#sh2)">
+    <rect x="250" y="395" width="300" height="32" rx="16" fill="url(#cardSun)"/>
+    <polygon points="550,395 588,411 550,427" fill="#FFE09A"/>
+    <polygon points="575,405 588,411 575,417" fill="#0F1E4D"/>
+    <rect x="228" y="395" width="32" height="32" rx="10" fill="url(#cardMag)"/>
+  </g>
+</svg>

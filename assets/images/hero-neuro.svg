@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" role="img" aria-label="Ilustración infantil de neurodesarrollo, bloques sensoriales y aprendizaje en familia">
+  <defs>
+    <linearGradient id="bgHero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7F9FF"/>
+      <stop offset="55%" stop-color="#FFF9EE"/>
+      <stop offset="100%" stop-color="#FFEFF9"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#27D5F7"/>
+      <stop offset="100%" stop-color="#00A7D8"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3561FF"/>
+      <stop offset="100%" stop-color="#0D35E0"/>
+    </linearGradient>
+    <linearGradient id="magGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF55BD"/>
+      <stop offset="100%" stop-color="#EB149E"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD466"/>
+      <stop offset="100%" stop-color="#FFB020"/>
+    </linearGradient>
+    <linearGradient id="mintGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3BE0BA"/>
+      <stop offset="100%" stop-color="#0FC29B"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0F1E4D" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <!-- Fondo cálido luminoso -->
+  <rect width="800" height="660" fill="url(#bgHero)"/>
+
+  <!-- Formas orgánicas de fondo -->
+  <circle cx="145" cy="125" r="110" fill="#00BCE8" opacity="0.1"/>
+  <circle cx="665" cy="140" r="95" fill="#EB149E" opacity="0.09"/>
+  <circle cx="640" cy="520" r="120" fill="#FFB72B" opacity="0.13"/>
+  <circle cx="160" cy="520" r="85" fill="#0FC29B" opacity="0.11"/>
+
+  <!-- Arco iris suave -->
+  <path d="M 190 450 A 210 210 0 0 1 610 450" fill="none" stroke="#00BCE8" stroke-width="18" stroke-linecap="round" opacity="0.22"/>
+  <path d="M 220 450 A 180 180 0 0 1 580 450" fill="none" stroke="#EB149E" stroke-width="16" stroke-linecap="round" opacity="0.2"/>
+  <path d="M 250 450 A 150 150 0 0 1 550 450" fill="none" stroke="#FFB72B" stroke-width="14" stroke-linecap="round" opacity="0.28"/>
+
+  <!-- Mesa de terapia infantil -->
+  <rect x="95" y="455" width="610" height="32" rx="16" fill="#FFFFFF" filter="url(#softShadow)"/>
+  <rect x="115" y="487" width="570" height="12" rx="6" fill="#DCEBFF"/>
+  <rect x="155" y="499" width="22" height="105" rx="11" fill="#C9DDFB"/>
+  <rect x="623" y="499" width="22" height="105" rx="11" fill="#C9DDFB"/>
+
+  <!-- Torre Montessori colorida (centro-izquierda) -->
+  <g filter="url(#softShadow)">
+    <!-- Bloque base azul -->
+    <rect x="180" y="395" width="150" height="60" rx="16" fill="url(#blueGrad)"/>
+    <circle cx="212" cy="425" r="9" fill="#FFFFFF" opacity="0.35"/>
+    <circle cx="255" cy="425" r="9" fill="#FFFFFF" opacity="0.35"/>
+    <circle cx="298" cy="425" r="9" fill="#FFFFFF" opacity="0.35"/>
+
+    <!-- Bloque medio cyan -->
+    <rect x="200" y="335" width="110" height="60" rx="16" fill="url(#cyanGrad)"/>
+    <path d="M 235 365 L 255 348 L 275 365 Z" fill="#FFFFFF" opacity="0.45"/>
+
+    <!-- Bloque superior magenta -->
+    <rect x="220" y="275" width="70" height="60" rx="16" fill="url(#magGrad)"/>
+    <circle cx="255" cy="305" r="13" fill="#FFFFFF" opacity="0.45"/>
+
+    <!-- Estrella dorada en la cima -->
+    <path d="M 255 215 L 266 238 L 292 241 L 273 259 L 278 284 L 255 272 L 232 284 L 237 259 L 218 241 L 244 238 Z" fill="url(#sunGrad)"/>
+  </g>
+
+  <!-- Nube de pensamiento / conexiones neuronales alegres (centro-derecha) -->
+  <g filter="url(#softShadow)">
+    <rect x="370" y="135" width="275" height="225" rx="34" fill="#FFFFFF"/>
+    <!-- Título simbólico de conexión neuronal -->
+    <line x1="435" y1="220" x2="508" y2="195" stroke="#00BCE8" stroke-width="5" stroke-linecap="round"/>
+    <line x1="508" y1="195" x2="578" y2="232" stroke="#EB149E" stroke-width="5" stroke-linecap="round"/>
+    <line x1="435" y1="220" x2="478" y2="288" stroke="#0D35E0" stroke-width="5" stroke-linecap="round"/>
+    <line x1="508" y1="195" x2="478" y2="288" stroke="#FFB72B" stroke-width="5" stroke-linecap="round"/>
+    <line x1="478" y1="288" x2="565" y2="292" stroke="#0FC29B" stroke-width="5" stroke-linecap="round"/>
+    <line x1="578" y1="232" x2="565" y2="292" stroke="#50B2EC" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Nodos coloridos -->
+    <circle cx="435" cy="220" r="22" fill="url(#cyanGrad)"/>
+    <circle cx="508" cy="195" r="26" fill="url(#blueGrad)"/>
+    <circle cx="578" cy="232" r="22" fill="url(#magGrad)"/>
+    <circle cx="478" cy="288" r="23" fill="url(#sunGrad)"/>
+    <circle cx="565" cy="292" r="20" fill="url(#mintGrad)"/>
+
+    <!-- Mini símbolos dentro de nodos -->
+    <circle cx="435" cy="220" r="7" fill="#FFFFFF"/>
+    <path d="M 508 184 L 512 192 L 520 193 L 514 199 L 515 207 L 508 203 L 501 207 L 502 199 L 496 193 L 504 192 Z" fill="#FFFFFF"/>
+    <path d="M 578 242 C 578 242 567 235 567 229 C 567 225 570 223 573 223 C 575 223 577 225 578 227 C 579 225 581 223 583 223 C 586 223 589 225 589 229 C 589 235 578 242 578 242 Z" fill="#FFFFFF"/>
+    <circle cx="478" cy="288" r="7" fill="#FFFFFF"/>
+    <path d="M 557 292 L 563 298 L 574 286" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Libros y fichas sobre la mesa (derecha) -->
+  <g filter="url(#softShadow)">
+    <rect x="420" y="405" width="118" height="50" rx="14" fill="url(#mintGrad)"/>
+    <rect x="436" y="421" width="54" height="7" rx="3.5" fill="#FFFFFF" opacity="0.75"/>
+    <rect x="436" y="434" width="36" height="6" rx="3" fill="#FFFFFF" opacity="0.5"/>
+
+    <rect x="556" y="388" width="66" height="67" rx="16" fill="url(#sunGrad)"/>
+    <circle cx="589" cy="421" r="17" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="589" cy="421" r="7" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Burbujas decorativas alegres -->
+  <circle cx="132" cy="245" r="14" fill="#EB149E" opacity="0.75"/>
+  <circle cx="164" cy="212" r="8" fill="#00BCE8" opacity="0.85"/>
+  <circle cx="678" cy="310" r="12" fill="#0FC29B" opacity="0.8"/>
+  <circle cx="695" cy="272" r="7" fill="#FFB72B" opacity="0.9"/>
+  <rect x="330" y="100" width="24" height="24" rx="7" fill="#FFB72B" transform="rotate(20 342 112)" opacity="0.85"/>
+  <rect x="645" y="102" width="20" height="20" rx="6" fill="#00BCE8" transform="rotate(-18 655 112)" opacity="0.85"/>
+</svg>
