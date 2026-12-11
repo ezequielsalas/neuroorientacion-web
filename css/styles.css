@@ -940,7 +940,7 @@ p {
 .profile-visual {
   position: relative;
   border-radius: var(--radius-lg);
-  padding: 32px 26px;
+  padding: 36px 26px;
   background:
     radial-gradient(circle at 20% 20%, rgba(0, 188, 232, 0.18), transparent 55%),
     radial-gradient(circle at 85% 80%, rgba(235, 20, 158, 0.16), transparent 55%),
@@ -950,8 +950,8 @@ p {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+  justify-content: center;
+  gap: 24px;
   height: 100%;
 }
 
