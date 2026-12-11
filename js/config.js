@@ -7,7 +7,7 @@
  */
 window.NEURO_CONFIG = {
   brandName: "Neuro Orientación",
-  specialistName: "Luz Elaine Herrera",
+  specialistName: "Dra. Luz Elaine Herrera Díaz, PhD",
 
   // Redes sociales
   instagramHandle: "@neuroorienta.team",

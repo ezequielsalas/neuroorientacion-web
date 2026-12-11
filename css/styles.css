@@ -939,24 +939,75 @@ p {
     radial-gradient(circle at 20% 20%, rgba(0, 188, 232, 0.18), transparent 55%),
     radial-gradient(circle at 85% 80%, rgba(235, 20, 158, 0.16), transparent 55%),
     linear-gradient(160deg, #F5FAFF 0%, #FFF7FC 100%);
-  border: 1.5px dashed rgba(13, 53, 224, 0.22);
+  border: 1.5px solid rgba(0, 188, 232, 0.22);
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: 360px;
+  min-height: 390px;
 }
 
-.profile-logo-emblem {
-  width: 210px;
-  margin: 0 auto 20px;
-  filter: drop-shadow(0 12px 24px rgba(13, 53, 224, 0.12));
-  transition: transform 0.45s var(--ease-spring);
+.profile-avatar-wrap {
+  position: relative;
+  margin-bottom: 22px;
 }
 
-.profile-visual:hover .profile-logo-emblem {
-  transform: scale(1.06) rotate(-2deg);
+.profile-avatar-ring {
+  width: 224px;
+  height: 224px;
+  padding: 7px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--cyan) 0%, var(--blue) 50%, var(--magenta) 100%);
+  box-shadow: 0 18px 38px rgba(13, 53, 224, 0.18);
+  transition: transform 0.45s var(--ease-spring), box-shadow 0.35s ease;
+}
+
+.profile-visual:hover .profile-avatar-ring {
+  transform: scale(1.04);
+  box-shadow: 0 22px 44px rgba(13, 53, 224, 0.24);
+}
+
+.profile-avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fff;
+  border: 4px solid #fff;
+}
+
+.profile-phd-badge {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, var(--blue), var(--magenta));
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  box-shadow: 0 8px 20px rgba(13, 53, 224, 0.32);
+  border: 3px solid #fff;
+}
+
+.profile-exp-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.profile-exp-pill {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 13px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-sky);
+  color: var(--navy);
+  border: 1px solid rgba(13, 53, 224, 0.12);
 }
 
 .profile-name-tag {
