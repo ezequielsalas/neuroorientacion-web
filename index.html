@@ -40,7 +40,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Hoja de estilos principal -->
-  <link rel="stylesheet" href="css/styles.css?v=2" />
+  <link rel="stylesheet" href="css/styles.css?v=3" />
 
   <!-- Datos estructurados SEO (Schema.org JSON-LD) -->
   <script type="application/ld+json">
@@ -81,6 +81,29 @@
         "founder": {
           "@id": "https://neuroorientacion.com/#specialist"
         },
+        "employee": [
+          {
+            "@id": "https://neuroorientacion.com/#specialist"
+          },
+          {
+            "@type": "Person",
+            "name": "Katherine Belliard",
+            "jobTitle": "Terapeuta Adjunta · Psicóloga Clínica y Neuropsicóloga",
+            "image": "https://neuroorientacion.com/assets/images/katherine-belliard.png"
+          },
+          {
+            "@type": "Person",
+            "name": "María Alejandra Rodríguez",
+            "jobTitle": "Terapeuta Adjunta · Neuropsicóloga Clínica",
+            "image": "https://neuroorientacion.com/assets/images/maria-alejandra-rodriguez.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Martha Niovetty Petitón Robles",
+            "jobTitle": "Terapeuta Adjunta · Psicóloga Clínica",
+            "image": "https://neuroorientacion.com/assets/images/martha-petiton.png"
+          }
+        ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Servicios de Neuro Orientación",
@@ -213,7 +236,7 @@
       <nav class="nav-desktop" aria-label="Navegación principal">
         <div class="nav-indicator" id="nav-indicator" aria-hidden="true"></div>
         <a href="#inicio" class="nav-link active">Inicio</a>
-        <a href="#perfil" class="nav-link">Perfil profesional</a>
+        <a href="#perfil" class="nav-link">Equipo profesional</a>
         <a href="#evaluaciones" class="nav-link">Evaluaciones</a>
         <a href="#terapias" class="nav-link">Terapias</a>
         <a href="#estimulacion" class="nav-link">Estimulación temprana</a>
@@ -253,7 +276,7 @@
       </div>
       <nav class="mobile-nav-list">
         <a href="#inicio" class="mobile-nav-link active">Inicio <span>→</span></a>
-        <a href="#perfil" class="mobile-nav-link">Perfil profesional <span>→</span></a>
+        <a href="#perfil" class="mobile-nav-link">Equipo profesional <span>→</span></a>
         <a href="#evaluaciones" class="mobile-nav-link">Evaluaciones <span>→</span></a>
         <a href="#terapias" class="mobile-nav-link">Terapias <span>→</span></a>
         <a href="#estimulacion" class="mobile-nav-link">Estimulación temprana <span>→</span></a>
@@ -385,9 +408,9 @@
     <section class="section section-sky" id="perfil" aria-labelledby="titulo-perfil">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker kicker-blue">Perfil profesional</span>
-          <h2 class="section-title" id="titulo-perfil">Conoce a la Dra. Luz Elaine Herrera Díaz</h2>
-          <p class="section-desc">Formación doctoral y clínica internacional combinada con cercanía, calidez y un acompañamiento respetuoso para cada familia.</p>
+          <span class="section-kicker kicker-blue">Equipo profesional</span>
+          <h2 class="section-title" id="titulo-perfil">Conoce a nuestro equipo de especialistas</h2>
+          <p class="section-desc">Liderado por la Dra. Luz Elaine Herrera Díaz, nuestro equipo multidisciplinario combina rigor clínico internacional con cercanía y calidez para cada familia.</p>
         </div>
 
         <article class="profile-card reveal">
@@ -400,7 +423,7 @@
             </div>
             <div class="profile-name-tag" style="width:100%;">
               <h3>Dra. Luz Elaine Herrera Díaz</h3>
-              <span>Doctora en Psicología · Máster en Neuropsicología</span>
+              <span>Directora · Doctora en Psicología · Máster en Neuropsicología</span>
             </div>
           </div>
 
@@ -464,6 +487,86 @@
             </div>
           </div>
         </article>
+
+        <!-- Terapeutas Adjuntas -->
+        <div class="team-subsection reveal">
+          <div class="team-sub-header">
+            <span class="section-kicker kicker-magenta" style="margin-bottom:10px;">Terapeutas adjuntas</span>
+            <h3>Especialistas que acompañan a tu familia</h3>
+            <p>Profesionales en psicología clínica, neuropsicología y terapia familiar que trabajan en equipo bajo el modelo de Neuro Orientación.</p>
+          </div>
+
+          <div class="team-grid">
+            <!-- 1. Katherine Belliard -->
+            <article class="team-card" style="--member-accent:var(--cyan); --member-soft:var(--cyan-soft); --member-dark:var(--cyan-dark);">
+              <div class="team-avatar-ring">
+                <img src="assets/images/katherine-belliard.png" alt="Fotografía profesional de Katherine Belliard, Psicóloga Clínica y Neuropsicóloga" class="team-avatar-img" width="480" height="480" loading="lazy" />
+              </div>
+              <span class="team-role-badge">Terapeuta adjunta</span>
+              <h4>Katherine Belliard</h4>
+              <p class="team-specialty">Psicóloga Clínica · Neuropsicóloga</p>
+              <p class="team-bio">
+                Especialista en el ámbito clínico y educativo con amplia trayectoria en evaluación diagnóstica, neurodesarrollo y acompañamiento a familias, niños, adolescentes y equipos docentes.
+              </p>
+              <ul class="team-credentials">
+                <li><strong>Máster en Neuropsicología</strong> · Universidad de Salamanca (USAL)</li>
+                <li><strong>Especialidad Dual en Psicoterapia</strong> · UNIBE &amp; USAL</li>
+                <li><strong>Lic. en Psicología Clínica</strong> (UNIBE) y <strong>Psicometría</strong> (ISPE)</li>
+                <li>Entrenamiento clínico en <strong>ADOS-2</strong>, <strong>ADI-R</strong> y <strong>PECS Nivel 1</strong></li>
+                <li>Experiencia en <strong>CAID</strong>, Centro Vida y Familia y exdocente <strong>PUCMM</strong></li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-sm" data-select-service="Terapias" data-select-note="Me gustaría solicitar una cita con Katherine Belliard.">
+                Agendar con Katherine
+              </button>
+            </article>
+
+            <!-- 2. María Alejandra Rodríguez -->
+            <article class="team-card" style="--member-accent:var(--magenta); --member-soft:var(--magenta-soft); --member-dark:var(--magenta-dark);">
+              <div class="team-avatar-ring">
+                <img src="assets/images/maria-alejandra-rodriguez.png" alt="Fotografía profesional de María Alejandra Rodríguez, Neuropsicóloga Clínica" class="team-avatar-img" width="480" height="480" loading="lazy" />
+              </div>
+              <span class="team-role-badge">Terapeuta adjunta</span>
+              <h4>María Alejandra Rodríguez</h4>
+              <p class="team-specialty">Neuropsicóloga Clínica · Terapeuta Infantil</p>
+              <p class="team-bio">
+                Psicóloga clínica especialista en evaluación y rehabilitación neuropsicológica, terapia de aprendizaje, estimulación cognitiva y programas neurocognitivos para niños con TEA y adultos.
+              </p>
+              <ul class="team-credentials">
+                <li><strong>Máster en Neurorrehabilitación Integral</strong> · ISEP (Madrid)</li>
+                <li><strong>Máster en Evaluación y Rehabilitación Neuropsicológicas</strong> · Univ. Camilo José Cela</li>
+                <li><strong>Lic. en Psicología Clínica</strong> · UNPHU (Exequátur 796-21 · CODOPSI 21-18059)</li>
+                <li>Experiencia en <strong>Plaza de la Salud</strong>, <strong>Paidós</strong> y <strong>CEADAC</strong> (Madrid)</li>
+                <li>Formación en estimulación multisensorial <strong>Snoezelen</strong> y apoyo a la memoria</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-sm" data-select-service="Terapias" data-select-note="Me gustaría solicitar una cita con María Alejandra Rodríguez.">
+                Agendar con María Alejandra
+              </button>
+            </article>
+
+            <!-- 3. Martha Niovetty Petitón Robles -->
+            <article class="team-card" style="--member-accent:var(--mint); --member-soft:var(--mint-soft); --member-dark:var(--mint-dark);">
+              <div class="team-avatar-ring">
+                <img src="assets/images/martha-petiton.png" alt="Fotografía profesional de Martha Niovetty Petitón Robles, Psicóloga Clínica" class="team-avatar-img" width="480" height="480" loading="lazy" />
+              </div>
+              <span class="team-role-badge">Terapeuta adjunta</span>
+              <h4>Martha Niovetty Petitón Robles</h4>
+              <p class="team-specialty">Psicóloga Clínica · Terapia Familiar</p>
+              <p class="team-bio">
+                Psicóloga clínica enfocada en un acompañamiento cálido, cercano y humano para familias, parejas y niños, integrando el análisis conductual y la evaluación psicológica.
+              </p>
+              <ul class="team-credentials">
+                <li><strong>Lic. en Psicología Clínica</strong> · Universidad O&amp;M (Exequátur 80998)</li>
+                <li><strong>Maestría en Terapia Familiar y de Pareja</strong> · Univ. Católica de Santo Domingo (en pasantía)</li>
+                <li>Voluntariado en jornadas de evaluación y detección de <strong>TEA</strong> (Fundación Luzma)</li>
+                <li>Formación en <strong>Análisis de la Conducta</strong> (Centro de Salud Mental Padre Billini)</li>
+                <li>Capacitación en evaluación psicológica y de la personalidad</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-sm" data-select-service="Terapias" data-select-note="Me gustaría solicitar una cita con Martha Niovetty Petitón Robles.">
+                Agendar con Martha
+              </button>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1440,7 +1543,7 @@
           <h4>Navegación</h4>
           <ul class="footer-links">
             <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#perfil">Perfil profesional</a></li>
+            <li><a href="#perfil">Equipo profesional</a></li>
             <li><a href="#evaluaciones">Evaluaciones</a></li>
             <li><a href="#terapias">Terapias</a></li>
           </ul>
