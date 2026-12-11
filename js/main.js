@@ -20,6 +20,18 @@
       el.textContent = config.instagramHandle || "@neuroorienta.team";
     });
 
+    const waNumber = config.whatsappNumber || "18492060193";
+    const defaultWaMsg = config.whatsappDefaultMessage || "Hola Neuro Orientación, me gustaría solicitar información.";
+    const defaultWaUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(defaultWaMsg)}`;
+
+    document.querySelectorAll("[data-wa-link]").forEach((el) => {
+      el.setAttribute("href", defaultWaUrl);
+    });
+
+    document.querySelectorAll("[data-phone-display]").forEach((el) => {
+      el.textContent = config.phoneDisplay || "849-206-0193";
+    });
+
     const addressEl = document.getElementById("contact-address");
     if (addressEl && config.address) addressEl.textContent = config.address;
 
@@ -418,7 +430,10 @@
       if (config.whatsappNumber) {
         const waUrl = `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(latestMessageText)}`;
         sendChannelBtn.setAttribute("href", waUrl);
-        sendChannelBtn.textContent = "Enviar por WhatsApp";
+        sendChannelBtn.textContent = "Abrir en WhatsApp";
+        sendChannelBtn.classList.remove("btn-instagram");
+        sendChannelBtn.classList.add("btn-whatsapp");
+        window.open(waUrl, "_blank", "noopener,noreferrer");
       } else {
         sendChannelBtn.setAttribute("href", config.instagramUrl || "https://www.instagram.com/neuroorienta.team/");
         sendChannelBtn.textContent = `Enviar por Instagram (${config.instagramHandle || "@neuroorienta.team"})`;
@@ -429,7 +444,7 @@
       formResultBox.classList.add("visible");
       formResultBox.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "nearest" });
     }
-    showToast("¡Mensaje listo para enviar a Neuro Orientación!");
+    showToast(config.whatsappNumber ? "Abriendo WhatsApp con tu mensaje..." : "¡Mensaje listo para enviar a Neuro Orientación!");
   });
 
   copyMsgBtn?.addEventListener("click", async () => {

@@ -13,10 +13,11 @@ window.NEURO_CONFIG = {
   instagramHandle: "@neuroorienta.team",
   instagramUrl: "https://www.instagram.com/neuroorienta.team/",
 
-  // Datos de contacto (dejar vacío "" mientras se confirman para usar Instagram como canal principal)
-  // Ejemplo WhatsApp RD: "18095551234" (código de país + número sin guiones ni espacios)
-  whatsappNumber: "",
-  phoneDisplay: "Por confirmar · Escríbenos por Instagram",
+  // Datos de contacto
+  // Formato internacional RD: "1" + número de 10 dígitos sin guiones ni espacios
+  whatsappNumber: "18492060193",
+  phoneDisplay: "849-206-0193",
+  whatsappDefaultMessage: "Hola Neuro Orientación, me gustaría solicitar información sobre sus servicios.",
   email: "",
   address: "República Dominicana · Consultar ubicación al agendar",
   schedule: "Lunes a sábado · Atención con cita previa",
