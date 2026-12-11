@@ -1090,15 +1090,18 @@ p {
 }
 
 .team-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 24px;
   align-items: stretch;
-  max-width: 980px;
+  max-width: 1160px;
   margin-inline: auto;
 }
 
 .team-card {
+  flex: 0 1 calc(33.333% - 16px);
+  min-width: 290px;
   background: #fff;
   border-radius: var(--radius-lg);
   padding: 30px 24px 26px;
@@ -1124,10 +1127,24 @@ p {
   background: var(--member-accent, var(--cyan));
 }
 
+.team-card.is-director::before {
+  background: linear-gradient(90deg, var(--cyan), var(--blue), var(--magenta), var(--sun));
+}
+
+.team-card.is-director {
+  border-color: rgba(13, 53, 224, 0.22);
+  box-shadow: var(--shadow-md);
+}
+
 .team-card:hover {
   transform: translateY(-9px) scale(1.012);
   box-shadow: var(--shadow-lg);
   border-color: var(--member-accent, var(--cyan));
+}
+
+.team-avatar-wrap {
+  position: relative;
+  display: inline-flex;
 }
 
 .team-avatar-ring {
@@ -1138,6 +1155,26 @@ p {
   background: linear-gradient(135deg, var(--member-accent, var(--cyan)), var(--blue));
   box-shadow: 0 12px 26px rgba(15, 30, 77, 0.14);
   transition: transform 0.42s var(--ease-spring);
+}
+
+.team-card.is-director .team-avatar-ring {
+  background: linear-gradient(135deg, var(--cyan) 0%, var(--blue) 50%, var(--magenta) 100%);
+}
+
+.team-phd-badge {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, var(--blue), var(--magenta));
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  box-shadow: 0 6px 16px rgba(13, 53, 224, 0.3);
+  border: 2.5px solid #fff;
 }
 
 .team-card:hover .team-avatar-ring {
@@ -1222,11 +1259,16 @@ p {
   margin-top: auto;
 }
 
-@media (max-width: 960px) {
-  .team-grid {
-    grid-template-columns: 1fr;
-    max-width: 520px;
-    margin-inline: auto;
+@media (max-width: 1040px) {
+  .team-card {
+    flex: 0 1 calc(50% - 12px);
+  }
+}
+
+@media (max-width: 680px) {
+  .team-card {
+    flex: 1 1 100%;
+    max-width: 480px;
   }
 }
 
